@@ -1,4 +1,4 @@
-# guark_gluon_classification_model_exercise
+# guark gluon classification model exercise
 In this exercise we analyze jets—collimated sprays of particles produced when ahigh-energy quark or gluon fragments and hadronizes. We use the Pythia 8 Quark and Gluon Jets dataset.
 This notebook assumes that the files QG_jets_1.npz and QG_jets_3.npz are in the same folder as the notebook. If the files are in any different location, please replace with appropriate paths
 #SUMMARY:
